@@ -342,6 +342,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/0050-powx-n) |
+| [0206-reverse-linked-list](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/0206-reverse-linked-list) |
 ## Graph Theory
 |  |
 | ------- |
@@ -412,4 +413,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/1357-apply-discount-every-n-orders) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
