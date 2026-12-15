@@ -92,6 +92,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1672-richest-customer-wealth](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/1672-richest-customer-wealth) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/1822-sign-of-the-product-of-an-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/2108-find-first-palindromic-string-in-the-array) |
@@ -240,6 +241,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0073-set-matrix-zeroes](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/0073-set-matrix-zeroes) |
 | [1267-count-servers-that-communicate](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/1267-count-servers-that-communicate) |
 | [1672-richest-customer-wealth](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/1672-richest-customer-wealth) |
+| [1992-find-all-groups-of-farmland](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Counting Sort
@@ -397,6 +399,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0145-binary-tree-postorder-traversal](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/0145-binary-tree-postorder-traversal) |
 | [1267-count-servers-that-communicate](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/1267-count-servers-that-communicate) |
 | [1971-find-if-path-exists-in-graph](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/1971-find-if-path-exists-in-graph) |
+| [1992-find-all-groups-of-farmland](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -406,6 +409,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0104-maximum-depth-of-binary-tree](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1267-count-servers-that-communicate](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/1267-count-servers-that-communicate) |
 | [1971-find-if-path-exists-in-graph](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/1971-find-if-path-exists-in-graph) |
+| [1992-find-all-groups-of-farmland](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/1992-find-all-groups-of-farmland) |
 ## Tree
 |  |
 | ------- |
