@@ -113,6 +113,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3904-smallest-stable-index-ii](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/3904-smallest-stable-index-ii) |
@@ -214,6 +215,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/23divyajain12-afk/Leetcode-Daily-Submissions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Simulation
 |  |
 | ------- |
