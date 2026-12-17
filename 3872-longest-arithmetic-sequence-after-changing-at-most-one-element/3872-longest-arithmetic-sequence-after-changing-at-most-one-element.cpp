@@ -20,15 +20,13 @@ public:
             if(i>0) ans =max(ans, suf[i]+1);
         }
         for(int i=1;i<n-1;i++){
+            if((nums[i-1]-nums[i+1])%2)continue;
             int d=nums[i-1]-nums[i+1];
-            if(d%2)continue;
             int cur=3;
             if(i>=2 && nums[i-2]-nums[i-1]==(d/2))cur+=pre[i-1]-1;
             if(i<=n-3 && nums[i+1]-nums[i+2]==(d/2)) cur+=suf[i+1]-1;
             ans = max(ans, cur);
         }
-        if(nums[0]-nums[2]==2*(nums[2]-nums[3])) ans=max(ans, suf[2]+2);
-        if(nums[n-3]-nums[n-1]==2*(nums[n-4]-nums[n-3])) ans=max(ans, pre[n-3]+2);
         return ans;
     }
 };
