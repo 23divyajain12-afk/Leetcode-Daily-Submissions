@@ -2,7 +2,7 @@ class Solution {
 public:
     int longestArithmetic(vector<int>& nums) {
         int n=nums.size();
-        vector<int> pre(n), suf(n),diff(n);
+        vector<int> pre(n), suf(n);
         pre[0]=1, pre[1]=2;
         for(int i=2;i<n;i++){
             if(nums[i] - nums[i-1] == nums[i-1] - nums[i-2]) pre[i]=pre[i-1]+1;
